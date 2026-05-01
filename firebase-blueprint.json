@@ -1,0 +1,22 @@
+{
+  "entities": {
+    "stats": {
+      "title": "Application Stats",
+      "description": "Global statistics for the application",
+      "type": "object",
+      "properties": {
+        "visitorCount": {
+          "type": "integer",
+          "description": "Total number of visitors"
+        }
+      },
+      "required": ["visitorCount"]
+    }
+  },
+  "firestore": {
+    "/stats/global": {
+      "schema": "stats",
+      "description": "Global statistics document"
+    }
+  }
+}
